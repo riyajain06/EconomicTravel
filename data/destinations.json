@@ -1,0 +1,19 @@
+[
+  {
+    "name": "Manali",
+    "type": "Hill Station",
+    "budget_range": [12000, 25000],
+    "best_time": "March-June",
+    "activities": [
+      "Solang Valley",
+      "Mall Road",
+      "Hadimba Temple"
+    ],
+    "avg_hotel_cost_per_night": 1500,
+    "food_cost_per_day": 700,
+    "transport_from_delhi": {
+      "bus": 1200,
+      "volvo": 1800
+    }
+  }
+]
